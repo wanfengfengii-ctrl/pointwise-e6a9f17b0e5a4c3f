@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "api",
+  "setup": [],
+  "start": ["python3", "-B", "service.py", "--host", "${POINTWISE_HOST}", "--desk-port", "${POINTWISE_PORT}", "--wing-port", "0", "--temp-state"],
+  "readiness_path": "/health",
+  "verify": ["python3", "-B", "check_project.py"],
+  "demo": ["python3", "-B", "demo.py"]
+}

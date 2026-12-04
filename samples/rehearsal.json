@@ -1,0 +1,13 @@
+{
+  "draft": {
+    "draft": "matinee-v1",
+    "cues": [
+      {"id": "A", "kind": "cue", "text": "左侧台准备"},
+      {"id": "B", "kind": "cue", "text": "右侧台预备"},
+      {"id": "READY", "kind": "report", "text": "侧台准备完毕"}
+    ],
+    "references": [{"report": "READY", "cue": "A"}]
+  },
+  "session": {"session": "S", "draft": "matinee-v1", "bindings": {"desk": "stage-desk", "wing": "left-wing"}},
+  "archive": {"session": "S", "id": "K", "label": "中场交班"}
+}
